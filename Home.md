@@ -4,9 +4,9 @@ The primary idea of this code, is make a simple javascript tooltip that can be u
 
 ## How to use it
 You have to make sure to do three things.
-1. Import the javascript library of simpletooltip.js and the css style.css
-2. Create a function to initialize the javascript objects. I recommend to call it: initToolTip()
-3. Charge the function in the onload of the body element in the page: "onload="initToolTip()"
+ 1.  Import the javascript library of simpletooltip.js and the css style.css
+ 1.  Create a function to initialize the javascript objects. I recommend to call it: initToolTip()
+ 1.  Charge the function in the onload of the body element in the page: "onload="initToolTip()"
 
 ...of course, you need to create a html inputs for use the tooltip.
 
